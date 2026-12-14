@@ -1,0 +1,16 @@
+ 1111  cd ..
+ 1112  mkdir compito
+ 1113  cd compito/
+ 1114  git init
+ 1115  nano 
+ 1116  git commit -m "creato il repo aggiunto un file"
+ 1117  git commit -m"creato il repo aggiunto un file"
+ 1118  git add *
+ 1119  git commit -m"creato il repo aggiunto un file"
+ 1120  git branch -M main
+ 1121  git remote add origin https://github.com/crookeDog/compito-laboratorio.git
+ 1122  git push -u origin main
+ 1123  git branch altro_branch
+ 1124  git switch -c altro_branch
+ 1125  git checkout altro_branch 
+ 1126  history 
